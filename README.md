@@ -26,7 +26,6 @@ A simple and interactive console-based Math Quiz game written in **C++**. The ga
 * **Language:** C++
 * **Compiler:** Any standard C++ compiler (GCC, Clang, MSVC)
 
--
 2. Open your terminal and compile it:
    ```bash
    g++ main.cpp -o MathQuiz
